@@ -35,6 +35,26 @@ DrDXT is a free, open-source Windows optimizer for gaming PCs. It compares setti
 The app speaks English and French. [CONTRIBUTING.md](CONTRIBUTING.md) and [PRIVACY.md](PRIVACY.md) have a French
 version, [SECURITY.md](SECURITY.md) holds both languages; the technical documents under `docs/` are mostly in French.
 
+<details>
+<summary><strong>A setting across matches</strong> · Diagram and example</summary>
+
+```mermaid
+flowchart TD
+A[Baseline matches] --> C[Compare performance]
+B[Matches with the setting] --> C
+C --> D[Review the result]
+D --> E[Keep or roll back]
+classDef core fill:#191920,stroke:#FF509E,color:#FFF7FB
+class C core
+```
+
+Compare the same game on the same PC. A faster match alone tells you little if the map also changed. The [validation notes](#where-the-project-stands) distinguish settings checked on the Intel and NVIDIA reference PC from AMD checks still open.
+
+**Suggested next check**  
+Record the hardware and driver versions alongside each AMD read-back and restore check. See the [AMD checklist](docs/VALIDATION-AMD.md).
+
+</details>
+
 ## What it does
 
 - **A scan** reads your processor, graphics card, memory, storage, Windows, network and BIOS. No setting is changed at
@@ -369,3 +389,9 @@ modified version goes by its own name.
 Shipped alongside: PresentMon (Intel, MIT license, `PresentMon-NOTICE-MIT.txt`) and QRCoder (MIT license,
 `QRCoder-LICENSE-MIT.txt`). NVAPI (NVIDIA) and ADLX (AMD) are not shipped: DrDXT calls the libraries your driver
 installed, from their public headers.
+
+---
+
+<a href="https://github.com/ablanchard-dev"><img width="100%" src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/edb1c33353f4785d3991c06272c768fb8bdbb7b2/assets/motion-hd/signature.gif" alt="DXT Research · Alexandre Blanchard"></a>
+
+[Profile](https://github.com/ablanchard-dev) &nbsp; / &nbsp; [DexCheck](https://github.com/ablanchard-dev/dexcheck#readme) &nbsp; · &nbsp; [ClaimCheck](https://github.com/ablanchard-dev/claimcheck#readme) &nbsp; / &nbsp; [All repositories](https://github.com/ablanchard-dev?tab=repositories)
