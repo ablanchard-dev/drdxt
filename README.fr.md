@@ -36,6 +36,26 @@ L'appli parle français et anglais. [CONTRIBUTING.fr.md](CONTRIBUTING.fr.md) et 
 ont leur version anglaise, [SECURITY.md](SECURITY.md) porte les deux langues ; les documents techniques de `docs/` sont
 surtout en français.
 
+<details>
+<summary><strong>Un réglage au fil des parties</strong> · Schéma et exemple</summary>
+
+```mermaid
+flowchart TD
+A[Parties de référence] --> C[Comparer les performances]
+B[Parties avec le réglage] --> C
+C --> D[Examiner le résultat]
+D --> E[Conserver ou rétablir]
+classDef core fill:#191920,stroke:#FF509E,color:#FFF7FB
+class C core
+```
+
+Compare deux parties du même jeu sur le même PC. Si la carte change aussi, une partie plus fluide ne suffit pas pour attribuer le gain au réglage. Les essais sur la machine de référence Intel et NVIDIA ne couvrent pas tous les réglages AMD.
+
+**À vérifier ensuite**  
+Note le matériel et la version du pilote pour chaque lecture et restauration de réglage dans la [fiche de validation AMD](docs/VALIDATION-AMD.fr.md).
+
+</details>
+
 ## Ce qu'il fait
 
 - **Un scan** lit ton processeur, ta carte graphique, ta mémoire, ton stockage, Windows, le réseau et le BIOS. Aucun réglage
@@ -398,3 +418,9 @@ désigne ce projet : une version modifiée se présente sous son propre nom.
 Livrés à côté : PresentMon (Intel, licence MIT, `PresentMon-NOTICE-MIT.txt`) et QRCoder (licence MIT,
 `QRCoder-LICENSE-MIT.txt`). NVAPI (NVIDIA) et ADLX (AMD) ne sont pas livrés : DrDXT appelle les bibliothèques que ton
 pilote a installées, d'après leurs en-têtes publics.
+
+---
+
+<a href="https://github.com/ablanchard-dev"><img width="100%" src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/edb1c33353f4785d3991c06272c768fb8bdbb7b2/assets/motion-hd/signature.gif" alt="DXT Research · Alexandre Blanchard"></a>
+
+[Profil](https://github.com/ablanchard-dev) &nbsp; / &nbsp; [DexCheck](https://github.com/ablanchard-dev/dexcheck#readme) &nbsp; · &nbsp; [ClaimCheck](https://github.com/ablanchard-dev/claimcheck#readme) &nbsp; / &nbsp; [Tous les dépôts](https://github.com/ablanchard-dev?tab=repositories)
