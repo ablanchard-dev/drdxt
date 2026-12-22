@@ -1,13 +1,16 @@
-<p align="center">
-  <img src="docs/images/banniere.png" alt="DrDXT, the honest PC optimizer for gamers" width="100%">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/drdxt-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/drdxt.gif" alt="DrDXT · A turbine with an illuminated speed scale" width="100%">
+</picture>
+
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; Windows · C# · .NET &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/drdxt.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/drdxt.jpg)</sub>
 
 <p align="center">
-  <a href="https://github.com/ablanchard-dev/drdxt/releases"><img alt="Download the Windows installer" src="https://img.shields.io/badge/download-Windows%20installer-3DF5FF?style=flat-square&labelColor=06070A"></a>
-  <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-8B5CFF?style=flat-square&labelColor=06070A"></a>
-  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-FF4FD8?style=flat-square&labelColor=06070A">
-  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-FFB547?style=flat-square&labelColor=06070A">
-  <a href="https://discord.gg/z6HJWDzfB3"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&labelColor=06070A&logo=discord&logoColor=white"></a>
+  <a href="https://github.com/ablanchard-dev/drdxt/releases"><img alt="Download the Windows installer" src="https://img.shields.io/badge/download-Windows%20installer-F64090?style=flat-square&labelColor=06070A"></a>
+  <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-35353E?style=flat-square&labelColor=06070A"></a>
+  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-35353E?style=flat-square&labelColor=06070A">
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-35353E?style=flat-square&labelColor=06070A">
+  <a href="https://discord.gg/z6HJWDzfB3"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-join-35353E?style=flat-square&labelColor=06070A&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -19,11 +22,7 @@
   <a href="README.fr.md">Français</a>
 </p>
 
-A PC gaming optimizer for Windows. Free, open source, and honest: it promises nothing it has not measured.
-
-DrDXT reads your machine, tells you what is costing you frames, and only applies settings it knows how to undo. Every
-setting is judged on your real matches: removed if it makes things worse, and a gain is only announced once measured.
-If your machine is already well set up, it tells you that too.
+DrDXT is a free, open-source Windows optimizer for gaming PCs. It compares settings across real matches on your machine, reports gains only after measuring them and rolls back changes that hurt performance. You can undo each adjustment.
 
 <p align="center">
   <img src="docs/images/accueil-en.png" alt="DrDXT home screen: the machine read domain by domain around the chrome sphere" width="100%">
